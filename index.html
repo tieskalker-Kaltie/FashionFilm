@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bedrijfsnaam</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+      color: white;
+    }
+
+    .video-background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      z-index: -1;
+      object-fit: cover;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .company-name {
+      font-size: 3em;
+      font-weight: bold;
+    }
+
+    .contact-footer {
+      position: absolute;
+      bottom: 20px;
+      width: 100%;
+      text-align: center;
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Achtergrondvideo -->
+  <video autoplay muted loop class="video-background">
+    <source src="background.mp4" type="video/mp4" />
+    Je browser ondersteunt geen video.
+  </video>
+
+  <!-- Inhoud -->
+  <div class="overlay">
+    <div class="company-name">KALTIE</div>
+    <div class="contact-footer">
+      <p>tieskalker@hotmail.com &nbsp; | &nbsp; +32 4 78 69 03 85</p>
+    </div>
+  </div>
+
+</body>
+</html>
